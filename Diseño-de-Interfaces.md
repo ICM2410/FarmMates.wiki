@@ -1,3 +1,6 @@
+### **Resumen**
+![FarmMates](https://github.com/ICM2410/FarmMates/assets/107778259/3f18c04d-71e0-4aca-9ddd-bb16d8970ccb)
+
 ### **Inicio de sesión**
 ![Login](https://github.com/ICM2410/FarmMates/assets/107778259/c8f335ef-3f7d-40ca-b155-8e0ceabea0f2)
 

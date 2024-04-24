@@ -1,5 +1,5 @@
 ### **Resumen**
-![FarmMates](https://github.com/ICM2410/FarmMates/assets/107778259/3f18c04d-71e0-4aca-9ddd-bb16d8970ccb)
+![FarmMates](https://github.com/ICM2410/FarmMates/assets/107778259/5ff8a0aa-ece2-4a7d-b275-d81946068c9d)
 
 ### **Auth**
 ![Login](https://github.com/ICM2410/FarmMates/assets/107778259/5c002bd0-7c76-476f-9073-2f0684523ba2)

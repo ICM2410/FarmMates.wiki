@@ -9,7 +9,7 @@
 ![Biometrics Login](https://github.com/ICM2410/FarmMates/assets/107778259/239dac9c-0594-46e4-a3ce-37873b764da1)
 
 ### **Home**
-![Inicio](https://github.com/ICM2410/FarmMates/assets/107778259/425255ef-d9a5-4ec3-9e10-903a04774fac)
+![Inicio](https://github.com/ICM2410/FarmMates/assets/107778259/b6d53d94-8a5d-4581-a697-9a94c5160552)
 ![Sectores](https://github.com/ICM2410/FarmMates/assets/107778259/1bab8f37-397c-4a81-a271-d5c9789dd909)
 
 

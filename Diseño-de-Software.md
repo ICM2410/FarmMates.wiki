@@ -6,6 +6,7 @@
 - **Quiero** crear una cuenta con nombre, foto de perfil, habilidades personales, correo y número de teléfono
 - **Para** poder acceder a una finca asignada
 
+
 - **Como** usuario
 - **Quiero** utilizar mis datos biométricos
 - **Para** una autenticación más segura y sencilla en la aplicación

@@ -14,6 +14,7 @@
 
 
 ### **Communication**
-![Chats](https://github.com/ICM2410/FarmMates/assets/107778259/bf7b1c12-a9d8-4dd4-a159-fd344a8abea7)
-![Chat](https://github.com/ICM2410/FarmMates/assets/107778259/407bfe05-1cee-4875-ba83-2bb44c950ad8)
+![Chats](https://github.com/ICM2410/FarmMates/assets/107778259/c9dd92a5-0e6d-48b1-ae6d-3f98f1f2296f)
+![Chat](https://github.com/ICM2410/FarmMates/assets/107778259/38fb9f6f-a35c-47e4-873d-3899dd112d70)
+
 
